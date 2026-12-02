@@ -1,0 +1,21 @@
+{
+  "name": "sketchain",
+  "owner": {
+    "name": "sketchain"
+  },
+  "metadata": {
+    "description": "Personal Claude skill marketplace"
+  },
+  "plugins": [
+    {
+      "name": "qqmusic",
+      "description": "QQ音乐助手：搜索、每日推荐、排行榜、AI歌单、听歌报告",
+      "source": {
+        "source": "github",
+        "repo": "tencentmusic/qqmusic-skills"
+      },
+      "strict": false,
+      "skills": ["./qqmusic"]
+    }
+  ]
+}
